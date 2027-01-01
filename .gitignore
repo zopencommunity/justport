@@ -1,0 +1,12 @@
+log/
+log.DEV/
+log.STABLE/
+build/
+install/
+.pip-cache/
+.zoslib_hooks/
+just/
+log.STABLE/
+install/
+lop-env.local
+*.o
